@@ -37,7 +37,7 @@ weights = [1.0]
 # real simulation 
 
 mc_sims = 100
-T = 365
+T = 252
 meanM = np.full(shape=(T,len(meanReturn)),fill_value=meanReturn)
 meanM = meanM.T
 initial = 1000
